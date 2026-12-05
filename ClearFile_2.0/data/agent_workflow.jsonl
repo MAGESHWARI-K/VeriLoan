@@ -1,0 +1,86 @@
+{"timestamp": "2026-11-27T12:19:42", "run_id": "e2b6f7ad-1e9c-4ad3-a18f-a27929344dfe", "agent": "Supervisor", "event": "workflow_started", "details": {"workers": ["EvidenceWorker", "ConsistencyWorker", "RiskWorker"], "max_concurrency": 3}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "e2b6f7ad-1e9c-4ad3-a18f-a27929344dfe", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "e2b6f7ad-1e9c-4ad3-a18f-a27929344dfe", "agent": "ConsistencyWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "e2b6f7ad-1e9c-4ad3-a18f-a27929344dfe", "agent": "RiskWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "e2b6f7ad-1e9c-4ad3-a18f-a27929344dfe", "agent": "EvidenceWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "e2b6f7ad-1e9c-4ad3-a18f-a27929344dfe", "agent": "ConsistencyWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 1, "flag_count": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "e2b6f7ad-1e9c-4ad3-a18f-a27929344dfe", "agent": "RiskWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "e2b6f7ad-1e9c-4ad3-a18f-a27929344dfe", "agent": "Supervisor", "event": "workflow_completed", "details": {"duration_seconds": 0.002, "failed_workers": 0, "decision": "NOT_DECIDED"}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6299af90-4056-446a-a072-37a6df0915e7", "agent": "Supervisor", "event": "workflow_started", "details": {"workers": ["EvidenceWorker", "ConsistencyWorker", "RiskWorker"], "max_concurrency": 3}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6299af90-4056-446a-a072-37a6df0915e7", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6299af90-4056-446a-a072-37a6df0915e7", "agent": "ConsistencyWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6299af90-4056-446a-a072-37a6df0915e7", "agent": "RiskWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6299af90-4056-446a-a072-37a6df0915e7", "agent": "EvidenceWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6299af90-4056-446a-a072-37a6df0915e7", "agent": "ConsistencyWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 2, "flag_count": 2}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6299af90-4056-446a-a072-37a6df0915e7", "agent": "RiskWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 1, "flag_count": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6299af90-4056-446a-a072-37a6df0915e7", "agent": "Supervisor", "event": "workflow_completed", "details": {"duration_seconds": 0.001, "failed_workers": 0, "decision": "NOT_DECIDED"}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "18c2fbc0-a815-4ea2-aaa5-b56d11b532b4", "agent": "Supervisor", "event": "workflow_started", "details": {"workers": ["EvidenceWorker", "ConsistencyWorker", "RiskWorker"], "max_concurrency": 3}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "18c2fbc0-a815-4ea2-aaa5-b56d11b532b4", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "18c2fbc0-a815-4ea2-aaa5-b56d11b532b4", "agent": "ConsistencyWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "18c2fbc0-a815-4ea2-aaa5-b56d11b532b4", "agent": "RiskWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "18c2fbc0-a815-4ea2-aaa5-b56d11b532b4", "agent": "EvidenceWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 1, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "18c2fbc0-a815-4ea2-aaa5-b56d11b532b4", "agent": "ConsistencyWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 1, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "18c2fbc0-a815-4ea2-aaa5-b56d11b532b4", "agent": "RiskWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "18c2fbc0-a815-4ea2-aaa5-b56d11b532b4", "agent": "Supervisor", "event": "workflow_completed", "details": {"duration_seconds": 0.001, "failed_workers": 0, "decision": "NOT_DECIDED"}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "Supervisor", "event": "workflow_started", "details": {"workers": ["EvidenceWorker", "ConsistencyWorker", "RiskWorker"], "max_concurrency": 3}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "ConsistencyWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "RiskWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "EvidenceWorker", "event": "worker_retry", "details": {"attempt": 1, "error_type": "RuntimeError", "retry_limit": 2}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "ConsistencyWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:42", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "RiskWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 2}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "EvidenceWorker", "event": "worker_retry", "details": {"attempt": 2, "error_type": "RuntimeError", "retry_limit": 2}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "EvidenceWorker", "event": "worker_failed", "details": {"attempts": 2}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "6b67d811-0873-415b-b49a-8ef2d4d28956", "agent": "Supervisor", "event": "workflow_completed", "details": {"duration_seconds": 0.252, "failed_workers": 1, "decision": "NOT_DECIDED"}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "33cc5d5d-e3a8-4323-bc2e-88f19161bd85", "agent": "Supervisor", "event": "workflow_started", "details": {"workers": ["EvidenceWorker", "ConsistencyWorker", "RiskWorker"], "max_concurrency": 3}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "33cc5d5d-e3a8-4323-bc2e-88f19161bd85", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "33cc5d5d-e3a8-4323-bc2e-88f19161bd85", "agent": "ConsistencyWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "33cc5d5d-e3a8-4323-bc2e-88f19161bd85", "agent": "RiskWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "33cc5d5d-e3a8-4323-bc2e-88f19161bd85", "agent": "EvidenceWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 1, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "33cc5d5d-e3a8-4323-bc2e-88f19161bd85", "agent": "ConsistencyWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "33cc5d5d-e3a8-4323-bc2e-88f19161bd85", "agent": "RiskWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:19:43", "run_id": "33cc5d5d-e3a8-4323-bc2e-88f19161bd85", "agent": "Supervisor", "event": "workflow_completed", "details": {"duration_seconds": 0.001, "failed_workers": 0, "decision": "NOT_DECIDED"}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "4566a1f9-4606-4a89-b13e-185f8baafd68", "agent": "Supervisor", "event": "workflow_started", "details": {"workers": ["EvidenceWorker", "ConsistencyWorker", "RiskWorker"], "max_concurrency": 3}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "4566a1f9-4606-4a89-b13e-185f8baafd68", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "4566a1f9-4606-4a89-b13e-185f8baafd68", "agent": "ConsistencyWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "4566a1f9-4606-4a89-b13e-185f8baafd68", "agent": "RiskWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "4566a1f9-4606-4a89-b13e-185f8baafd68", "agent": "EvidenceWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "4566a1f9-4606-4a89-b13e-185f8baafd68", "agent": "ConsistencyWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 1, "flag_count": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "4566a1f9-4606-4a89-b13e-185f8baafd68", "agent": "RiskWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "4566a1f9-4606-4a89-b13e-185f8baafd68", "agent": "Supervisor", "event": "workflow_completed", "details": {"duration_seconds": 0.002, "failed_workers": 0, "decision": "NOT_DECIDED"}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "7fab5905-0e7b-4284-ba8f-304500541855", "agent": "Supervisor", "event": "workflow_started", "details": {"workers": ["EvidenceWorker", "ConsistencyWorker", "RiskWorker"], "max_concurrency": 3}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "7fab5905-0e7b-4284-ba8f-304500541855", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "7fab5905-0e7b-4284-ba8f-304500541855", "agent": "ConsistencyWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "7fab5905-0e7b-4284-ba8f-304500541855", "agent": "RiskWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "7fab5905-0e7b-4284-ba8f-304500541855", "agent": "EvidenceWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "7fab5905-0e7b-4284-ba8f-304500541855", "agent": "ConsistencyWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 2, "flag_count": 2}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "7fab5905-0e7b-4284-ba8f-304500541855", "agent": "RiskWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 1, "flag_count": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "7fab5905-0e7b-4284-ba8f-304500541855", "agent": "Supervisor", "event": "workflow_completed", "details": {"duration_seconds": 0.001, "failed_workers": 0, "decision": "NOT_DECIDED"}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "649fe459-24a3-4d83-a68f-5c352dabf209", "agent": "Supervisor", "event": "workflow_started", "details": {"workers": ["EvidenceWorker", "ConsistencyWorker", "RiskWorker"], "max_concurrency": 3}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "649fe459-24a3-4d83-a68f-5c352dabf209", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "649fe459-24a3-4d83-a68f-5c352dabf209", "agent": "ConsistencyWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "649fe459-24a3-4d83-a68f-5c352dabf209", "agent": "RiskWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "649fe459-24a3-4d83-a68f-5c352dabf209", "agent": "EvidenceWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 1, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "649fe459-24a3-4d83-a68f-5c352dabf209", "agent": "ConsistencyWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 1, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "649fe459-24a3-4d83-a68f-5c352dabf209", "agent": "RiskWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "649fe459-24a3-4d83-a68f-5c352dabf209", "agent": "Supervisor", "event": "workflow_completed", "details": {"duration_seconds": 0.001, "failed_workers": 0, "decision": "NOT_DECIDED"}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "Supervisor", "event": "workflow_started", "details": {"workers": ["EvidenceWorker", "ConsistencyWorker", "RiskWorker"], "max_concurrency": 3}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "ConsistencyWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "RiskWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "EvidenceWorker", "event": "worker_retry", "details": {"attempt": 1, "error_type": "RuntimeError", "retry_limit": 2}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "ConsistencyWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:23", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "RiskWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 2}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "EvidenceWorker", "event": "worker_retry", "details": {"attempt": 2, "error_type": "RuntimeError", "retry_limit": 2}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "EvidenceWorker", "event": "worker_failed", "details": {"attempts": 2}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "85b8f7cf-0de3-49f8-9e9a-9eec25924c97", "agent": "Supervisor", "event": "workflow_completed", "details": {"duration_seconds": 0.252, "failed_workers": 1, "decision": "NOT_DECIDED"}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "cebdfdaf-9cda-4087-862e-53d757243870", "agent": "Supervisor", "event": "workflow_started", "details": {"workers": ["EvidenceWorker", "ConsistencyWorker", "RiskWorker"], "max_concurrency": 3}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "cebdfdaf-9cda-4087-862e-53d757243870", "agent": "EvidenceWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "cebdfdaf-9cda-4087-862e-53d757243870", "agent": "ConsistencyWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "cebdfdaf-9cda-4087-862e-53d757243870", "agent": "RiskWorker", "event": "worker_started", "details": {"attempt": 1}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "cebdfdaf-9cda-4087-862e-53d757243870", "agent": "EvidenceWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 1, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "cebdfdaf-9cda-4087-862e-53d757243870", "agent": "ConsistencyWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "cebdfdaf-9cda-4087-862e-53d757243870", "agent": "RiskWorker", "event": "worker_completed", "details": {"attempt": 1, "evidence_count": 0, "flag_count": 0}}
+{"timestamp": "2026-11-27T12:47:24", "run_id": "cebdfdaf-9cda-4087-862e-53d757243870", "agent": "Supervisor", "event": "workflow_completed", "details": {"duration_seconds": 0.001, "failed_workers": 0, "decision": "NOT_DECIDED"}}
